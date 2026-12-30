@@ -154,3 +154,65 @@ body {
     background-color:#e66d00;
     transform: translateY(-3px);
 }
+.github-section {
+    font-family: 'Exo 2', sans-serif;
+    padding: 70px 20px;
+    text-align: center;
+    background: #171717;
+}
+.acess {
+    color: var(--cnt);
+}
+.github-content {
+    max-width: 650px;
+    margin: auto;
+}
+.github-section h2 {
+    color: var(--texto);
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+.github-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 25px;
+    background: #ff8c32;
+    color: var(--texto);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.github-button:hover {
+    background: #e8751d;
+    transform: translateY(-3px);
+}
+.footer {
+    font-family: 'Exo 2', sans-serif;
+    background: #171717;
+    padding: 35px 20px;
+    text-align: center;
+    border-top: 1px solid #292929;
+}
+.footer-content h3 {
+    color: var(--laranja);
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+.footer-content p {
+    color: var(--texto);
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+.footer-line {
+    width: 60px;
+    height: 2px;
+    background: var(--laranja);
+    margin: 0 auto 20px;
+}
+.footer-content span {
+    color: #777777;
+    font-size: 12px;
+}
